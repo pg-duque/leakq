@@ -1,0 +1,87 @@
+{
+  "capture": {
+    "monitor": 2,
+    "region": {
+      "mode": "relative",
+      "left": 0.25,
+      "top": 0.3,
+      "width": 0.5,
+      "height": 0.4
+    },
+    "fps": 2,
+    "grayscale": true,
+    "downscale": 1.0,
+    "include_cursor": false
+  },
+
+  "detection": {
+    "threshold": 0.75,
+    "confirmations_required": 2,
+    "debounce_seconds": 0.35
+  },
+
+  "paths": {
+    "templates_dir": "assets/templates",
+    "logs_dir": "logs"
+  },
+
+  "safety": {
+    "enabled_by_default": false,
+    "cooldown_seconds": 10.0,
+    "mouse_mode": "move_and_click"
+  },
+
+  "debug": {
+    "save_frames": false,
+    "save_every_n": 30,
+    "output_dir": "debug_frames"
+  },
+
+  "hotkey": {
+    "enabled": true,
+    "toggle": "ctrl+alt+q"
+  },
+
+  "preset": "balanced",
+
+  "presets": {
+    "fast": {
+      "detection": {
+        "confirmations_required": 1,
+        "debounce_seconds": 0.15
+      },
+      "safety": {
+        "cooldown_seconds": 5.0
+      },
+      "capture": {
+        "fps": 3
+      }
+    },
+
+    "balanced": {
+      "detection": {
+        "confirmations_required": 2,
+        "debounce_seconds": 0.35
+      },
+      "safety": {
+        "cooldown_seconds": 10.0
+      },
+      "capture": {
+        "fps": 2
+      }
+    },
+
+    "safe": {
+      "detection": {
+        "confirmations_required": 3,
+        "debounce_seconds": 0.6
+      },
+      "safety": {
+        "cooldown_seconds": 20.0
+      },
+      "capture": {
+        "fps": 1.5
+      }
+    }
+  }
+}

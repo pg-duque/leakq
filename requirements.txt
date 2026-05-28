@@ -1,0 +1,7 @@
+opencv-python
+mss
+pyautogui
+pystray
+numpy
+Pillow
+keyboard

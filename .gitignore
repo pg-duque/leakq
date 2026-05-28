@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# PyInstaller
+*.manifest
+*.pyz
+
+# Runtime output
+logs/
+debug_frames/
+*.log
+
+# OS noise
+Thumbs.db
+.DS_Store
+
+# Local secrets / overrides
+.env
+.env.*
+config/*.local.json
