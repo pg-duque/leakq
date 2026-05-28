@@ -153,11 +153,3 @@ pyinstaller LeakQ.spec
 ```
 
 The generated executable will be placed in `dist/`.
-
-## Development Notes
-
-Generated files such as `dist/`, `build/`, `logs/`, `debug_frames/`, `.venv/`, and `__pycache__/` are ignored by Git. Keep template images and source files committed; keep runtime output out of the repository.
-
-## License
-
-No license has been selected yet. Add one before publishing if you want other people to be able to reuse or modify the code under clear terms.
